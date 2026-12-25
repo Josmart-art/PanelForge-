@@ -10,6 +10,4 @@ https://github.com/Josmart-art/PanelForge-/releases/tag/PanelForge
 
 https://github.com/Josmart-art/PanelForge-/archive/refs/tags/PanelForge.tar.gz
 
-https://github.com/Josmart-art/PanelForge-/archive/refs/tags/PanelForge.zip
-
-https://github.com/Josmart-art/PanelForge-/releases/download/PanelForge/_MConverter.eu_ibis-paint-x-v14-1-6.zip
+https://github.com/Josmart-art/PanelForge-/releases/download/PanelForge/PanelForge.free.sourcecode.zip
